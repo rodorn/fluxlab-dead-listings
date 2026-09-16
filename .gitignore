@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+# katalog wynikowy klienta (wyjatek: sample_* trzymamy jako dowod dzialania)
+out/*
+!out/sample_raport.pdf
+!out/sample_301.csv
+!out/sample_301.nginx.conf
+!out/sample_301.htaccess
+!out/sample_sitemap.xml

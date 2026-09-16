@@ -1,0 +1,6 @@
+# Reguly przekierowan 301 wygenerowane przez FluxLab Dead Listings.
+# Wklej do pliku .htaccess w katalogu glownym (Apache, mod_alias).
+
+Redirect 301 /oferta/bmw-320d-2019-222 /oferty/
+Redirect 301 /oferta/vw-golf-2017-333 /oferty/
+Redirect 301 /oferta/ford-focus-2015-666 /oferty/
