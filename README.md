@@ -96,4 +96,4 @@ strony. Do audytu cudzej domeny nie są wymagane żadne dane logowania.
 
 ---
 
-FluxLab, automatyzacja procesów i SEO dla firm. [fluxlab.pl](https://fluxlab.pl)
+FluxLab, automatyzacja procesów i SEO dla firm. [fluxlab.pl](https://fluxlab.pl) (usługa: https://fluxlab.pl/alert-nowych-ogloszen-auta)
